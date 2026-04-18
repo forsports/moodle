@@ -8,7 +8,7 @@
         "moodle/lms": "5.2"
     },
     "require-dev": {
-        "phpunit/phpunit": "^11",
+        "phpunit/phpunit": "^12",
         "mikey179/vfsstream": "1.6.*",
         "behat/mink": "^1.11.0",
         "friends-of-behat/mink-extension": "^2.7.5",
